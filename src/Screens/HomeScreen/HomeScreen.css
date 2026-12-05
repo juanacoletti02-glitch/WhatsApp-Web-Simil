@@ -1,0 +1,28 @@
+/* App Layout */
+.app-layout {
+  flex: 1;
+  height: 100%;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  overflow: hidden;
+}
+
+/* Mobile: se muestra sidebar o chat, nunca ambos */
+@media (max-width: 767px) {
+  .app-layout .sidebar { display: flex; flex: 1; min-height: 0; }
+  .app-layout .chat-panel { display: none; }
+  .app-layout.chat-open .sidebar { display: none; }
+  .app-layout.chat-open .chat-panel { display: flex; flex: 1; }
+  .app-layout.chat-open .icon-rail { display: none; }
+}
+
+/* Desktop: rail + sidebar + chat en fila */
+@media (min-width: 768px) {
+  .app-layout {
+    flex-direction: row;
+    overflow: hidden;
+  }
+  .chat-panel { display: flex !important; }
+}

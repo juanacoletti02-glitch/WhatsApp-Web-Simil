@@ -1,0 +1,121 @@
+/* =========================================================
+   GLOBAL: variables, reset y utilidades compartidas
+   El CSS particular de cada componente vive en su carpeta.
+   ========================================================= */
+
+:root {
+  --bg: #161717;
+  --panel: #161717;
+  --panel-alt: #1D1F1F;
+  --panel-header: #1D1F1F;
+  --rail: #161717;
+  --rail-hover: rgba(255, 255, 255, 0.1);
+  --accent: #21C063;
+  --accent-dark: #21C063;
+  --accent-deemphasized: #103529;
+  --accent-emphasized: #D9FDD3;
+  --accent-soft: rgba(33, 192, 99, 0.15);
+  --text: #e9edef;
+  --text-strong: #ffffff;
+  --muted: rgba(255, 255, 255, 0.6);
+  --border: rgba(255, 255, 255, 0.1);
+  --danger: #fb5061;
+  --danger-bg: rgba(251, 80, 97, 0.12);
+  --mine: #144d37;
+  --theirs: #1D1F1F;
+  --shadow: 0 1px 3px rgba(0, 0, 0, 0.32);
+  --overlay: rgba(0, 0, 0, 0.32);
+  --search-bg: #1D1F1F;
+  font-family: "Segoe UI", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.4;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { height: 100dvh; margin: 0; padding: 0; overflow: hidden; }
+body { background: var(--bg); color: var(--text); }
+#root { display: flex; flex-direction: column; }
+h1, h2, h3, p { margin: 0; }
+ul { list-style: none; margin: 0; padding: 0; }
+button, input { font: inherit; }
+
+button:focus-visible, input:focus-visible, a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Utilidad: layout centrado de pantallas completas (login / 404) */
+.screen-center {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem 1rem;
+  background: linear-gradient(180deg, #1D1F1F 0 112px, #161717 112px);
+}
+
+/* Utilidad: texto solo para lectores de pantalla */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap; border: 0;
+}
+
+/* Utilidad: mensaje de error de formularios */
+.form-error {
+  color: var(--danger);
+  background: var(--danger-bg);
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* Scrollbars discretas (listas, ajustes, chat y menús) */
+.sidebar-content,
+.settings-scroll,
+.message-list,
+.contact-dropdown {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
+}
+
+.sidebar-content::-webkit-scrollbar,
+.settings-scroll::-webkit-scrollbar,
+.message-list::-webkit-scrollbar,
+.contact-dropdown::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.sidebar-content::-webkit-scrollbar-track,
+.settings-scroll::-webkit-scrollbar-track,
+.message-list::-webkit-scrollbar-track,
+.contact-dropdown::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb,
+.settings-scroll::-webkit-scrollbar-thumb,
+.message-list::-webkit-scrollbar-thumb,
+.contact-dropdown::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 999px;
+}
+
+.sidebar-content:hover::-webkit-scrollbar-thumb,
+.settings-scroll:hover::-webkit-scrollbar-thumb,
+.message-list:hover::-webkit-scrollbar-thumb,
+.contact-dropdown:hover::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:hover,
+.settings-scroll::-webkit-scrollbar-thumb:hover,
+.message-list::-webkit-scrollbar-thumb:hover,
+.contact-dropdown::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
