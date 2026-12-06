@@ -1,9 +1,9 @@
 /* Login */
 .login-card {
-  width: min(100%, 28rem);
+  width: min(100%, 448px);
   background: #1D1F1F;
-  padding: 2rem;
-  border-radius: 0.25rem;
+  padding: 32px;
+  border-radius: 4px;
   box-shadow: 0 17px 50px 0 rgba(0, 0, 0, 0.19), 0 12px 15px 0 rgba(0, 0, 0, 0.24);
   color: var(--text);
   border: 1px solid rgba(255, 255, 255, 0.06);
@@ -12,31 +12,31 @@
 .login-brand {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 8px;
   color: var(--primary);
-  font-size: 0.875rem;
+  font-size: 14px;
   font-weight: 600;
-  margin-bottom: 2rem;
+  margin-bottom: 32px;
   letter-spacing: 0.01em;
 }
-.login-brand i { font-size: 1.5rem; }
+.login-brand i { font-size: 24px; }
 
-.login-header { margin-bottom: 1.75rem; }
-.login-header h1 { font-size: 1.75rem; font-weight: 300; margin-bottom: 0.5rem; color: var(--text-bright); }
-.login-header p, .muted { color: var(--text-muted); font-size: 0.9375rem; }
+.login-header { margin-bottom: 28px; }
+.login-header h1 { font-size: 28px; font-weight: 300; margin-bottom: 8px; color: var(--text-bright); }
+.login-header p, .muted { color: var(--text-muted); font-size: 15px; }
 
-.login-form { display: grid; gap: 1.25rem; }
-.form-group { display: grid; gap: 0.5rem; }
-.form-group label { font-weight: 500; font-size: 0.875rem; color: var(--text-muted); }
+.login-form { display: grid; gap: 20px; }
+.form-group { display: grid; gap: 8px; }
+.form-group label { font-weight: 500; font-size: 14px; color: var(--text-muted); }
 .form-group input {
   width: 100%;
-  padding: 0.75rem 0;
+  padding: 12px 0;
   border: none;
   border-bottom: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: 0;
   color: var(--text);
   background: transparent;
-  font-size: 1rem;
+  font-size: 16px;
   transition: border-color 0.2s;
 }
 .form-group input:focus {
@@ -49,13 +49,13 @@
 .form-check {
   display: flex;
   align-items: center;
-  gap: 0.625rem;
+  gap: 10px;
   color: var(--text-muted);
-  font-size: 0.875rem;
+  font-size: 14px;
 }
 .form-check input[type="checkbox"] {
-  width: 1rem;
-  height: 1rem;
+  width: 16px;
+  height: 16px;
   margin: 0;
   accent-color: var(--primary);
   cursor: pointer;
@@ -64,15 +64,15 @@
 
 .btn-primary {
   border: none;
-  border-radius: 1.5rem;
-  padding: 0.625rem 1.5rem;
+  border-radius: 24px;
+  padding: 10px 24px;
   background: var(--primary);
   color: #111b21;
   font-weight: 600;
-  font-size: 0.875rem;
+  font-size: 14px;
   cursor: pointer;
   justify-self: start;
-  min-width: 7rem;
+  min-width: 112px;
 }
 .btn-primary:hover { background: #2ad06f; }
 .btn-primary:active { background: #1da855; }

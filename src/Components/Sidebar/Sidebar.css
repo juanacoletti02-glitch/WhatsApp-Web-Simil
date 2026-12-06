@@ -16,7 +16,7 @@
 }
 
 /* Desktop: ancho fijo del sidebar */
-@media (min-width: 768px) {
+@media (min-width: 751px) {
   .sidebar {
     width: min(400px, 38vw);
     min-width: 300px;

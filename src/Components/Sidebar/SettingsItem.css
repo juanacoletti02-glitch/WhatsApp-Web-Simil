@@ -1,31 +1,31 @@
 .settings-item {
   display: flex;
   align-items: center;
-  gap: 0.875rem;
+  gap: 14px;
   width: 100%;
   border: none;
   background: transparent;
   color: var(--text);
   text-align: left;
   cursor: pointer;
-  padding: 0.875rem 0.5rem;
-  border-radius: 0.5rem;
+  padding: 14px 8px;
+  border-radius: 8px;
 }
 .settings-item:hover { background: var(--hover); }
 .settings-item-icon {
-  width: 2.25rem;
-  height: 2.25rem;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   display: grid;
   place-items: center;
   background: var(--surface-alt);
   color: var(--text);
-  font-size: 1rem;
+  font-size: 16px;
   flex-shrink: 0;
 }
-.settings-item-text { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
-.settings-item-text strong { font-weight: 500; font-size: 0.95rem; }
-.settings-item-text small { font-size: 0.78rem; color: var(--text-muted); line-height: 1.25; }
+.settings-item-text { display: flex; flex-direction: column; gap: 1.6px; min-width: 0; }
+.settings-item-text strong { font-weight: 500; font-size: 15.2px; }
+.settings-item-text small { font-size: 12.48px; color: var(--text-muted); line-height: 1.25; }
 .settings-item.danger { color: var(--danger); }
 .settings-item.danger:hover { background: var(--danger-muted); }
 .settings-item.danger .settings-item-icon { color: var(--danger); }

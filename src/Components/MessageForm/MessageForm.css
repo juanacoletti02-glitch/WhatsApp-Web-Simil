@@ -2,9 +2,9 @@
 .message-form-wrap {
   flex-shrink: 0;
   background: transparent;
-  padding: 0.5rem 0.75rem ;
+  padding: 8px 12px ;
 }
 .message-form { 
   display: grid; 
-  gap: 0.5rem; 
+  gap: 8px; 
 }

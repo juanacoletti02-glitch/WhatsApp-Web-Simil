@@ -10,7 +10,7 @@
 }
 
 /* Mobile: se muestra sidebar o chat, nunca ambos */
-@media (max-width: 767px) {
+@media (max-width: 750px) {
   .app-layout .sidebar { display: flex; flex: 1; min-height: 0; }
   .app-layout .chat-panel { display: none; }
   .app-layout.chat-open .sidebar { display: none; }
@@ -19,7 +19,7 @@
 }
 
 /* Desktop: rail + sidebar + chat en fila */
-@media (min-width: 768px) {
+@media (min-width: 751px) {
   .app-layout {
     flex-direction: row;
     overflow: hidden;

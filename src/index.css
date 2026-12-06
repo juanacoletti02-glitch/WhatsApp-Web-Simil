@@ -47,7 +47,7 @@ textarea:focus-visible {
   min-height: 100dvh;
   display: grid;
   place-items: center;
-  padding: 1.5rem 1rem;
+  padding: 24px 16px;
   background: linear-gradient(180deg, #1D1F1F 0 112px, #161717 112px);
 }
 
@@ -65,9 +65,9 @@ textarea:focus-visible {
 .form-error {
   color: var(--danger);
   background: var(--danger-muted);
-  padding: 0.625rem 0.75rem;
-  border-radius: 0.5rem;
-  font-size: 0.95rem;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 15.2px;
 }
 
 /* Scrollbars discretas (listas, ajustes, chat y menús) */

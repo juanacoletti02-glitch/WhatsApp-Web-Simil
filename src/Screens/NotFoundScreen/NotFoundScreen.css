@@ -1,14 +1,14 @@
 /* Not Found */
 .notfound-card {
-  width: min(100%, 28rem);
+  width: min(100%, 448px);
   background: #1D1F1F;
-  padding: 2rem;
-  border-radius: 0.25rem;
+  padding: 32px;
+  border-radius: 4px;
   box-shadow: 0 17px 50px 0 rgba(0, 0, 0, 0.19), 0 12px 15px 0 rgba(0, 0, 0, 0.24);
   color: var(--text);
   border: 1px solid rgba(255, 255, 255, 0.06);
   text-align: center;
   display: grid;
-  gap: 1rem;
+  gap: 16px;
 }
 .notfound-card a { color: var(--primary); font-weight: 600; }
