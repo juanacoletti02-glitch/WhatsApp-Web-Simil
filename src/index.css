@@ -23,20 +23,47 @@
   line-height: 1.4;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
-html, body, #root { height: 100dvh; margin: 0; padding: 0; overflow: hidden; }
-body { background: var(--bg); color: var(--text); }
-#root { display: flex; flex-direction: column; }
-h1, h2, h3, p { margin: 0; }
-ul { list-style: none; margin: 0; padding: 0; }
-button, input, textarea { font: inherit; }
+*, *::before, *::after { 
+  box-sizing: border-box; 
+}
+
+html, body, #root { 
+  height: 100dvh; 
+  margin: 0; 
+  padding: 0; 
+  overflow: hidden; 
+}
+
+body { 
+  background: var(--bg); 
+  color: var(--text); 
+}
+
+#root { 
+  display: flex; 
+  flex-direction: column; 
+}
+
+h1, h2, h3, p { 
+  margin: 0; 
+}
+
+ul { 
+  list-style: none; 
+  margin: 0; 
+  padding: 0; 
+}
+
+button, input, textarea { 
+  font: inherit; 
+}
 
 button:focus-visible, a:focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }
 
-/* inputs de texto: el foco se indica por su contenedor */
+/* inputs de texto */
 input:focus-visible,
 textarea:focus-visible {
   outline: none;
@@ -70,13 +97,13 @@ textarea:focus-visible {
   font-size: 15.2px;
 }
 
-/* Scrollbars discretas (listas, ajustes, chat y menús) */
+/* Scrollbars (listas, ajustes, chat y menús) */
 .sidebar-content,
 .settings-scroll,
 .message-list,
 .contact-dropdown {
   scrollbar-width: thin;
-  scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
+  scrollbar-color: #1d1f1f;
 }
 
 .sidebar-content::-webkit-scrollbar,
@@ -106,12 +133,19 @@ textarea:focus-visible {
 .settings-scroll:hover::-webkit-scrollbar-thumb,
 .message-list:hover::-webkit-scrollbar-thumb,
 .contact-dropdown:hover::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.18);
+  background: rgba(255, 255, 255, 0.25);
 }
 
 .sidebar-content::-webkit-scrollbar-thumb:hover,
 .settings-scroll::-webkit-scrollbar-thumb:hover,
 .message-list::-webkit-scrollbar-thumb:hover,
 .contact-dropdown::-webkit-scrollbar-thumb:hover {
-  background: rgba(255, 255, 255, 0.3);
+  background: #ffffff;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:active,
+.settings-scroll::-webkit-scrollbar-thumb:active,
+.message-list::-webkit-scrollbar-thumb:active,
+.contact-dropdown::-webkit-scrollbar-thumb:active {
+  background: #ffffff;
 }

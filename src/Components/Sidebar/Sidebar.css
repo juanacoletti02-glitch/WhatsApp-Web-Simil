@@ -13,6 +13,7 @@
   min-height: 0;
   flex: 1;
   scrollbar-gutter: stable;
+  margin: 8px 0;
 }
 
 /* Desktop: ancho fijo del sidebar */
