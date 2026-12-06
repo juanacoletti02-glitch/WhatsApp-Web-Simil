@@ -1,3 +1,5 @@
+import "./SettingsItem.css";
+
 export default function SettingsItem({ icon, title, description, danger = false, onClick }) {
   return (
     <li>

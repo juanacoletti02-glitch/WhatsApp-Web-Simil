@@ -1,0 +1,14 @@
+.icon-btn {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+.icon-btn:hover { background: var(--rail-hover); color: var(--text); }
+.icon-btn.active { background: var(--rail-hover); color: var(--text); }

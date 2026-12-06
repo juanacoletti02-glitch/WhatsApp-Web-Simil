@@ -1,3 +1,5 @@
+import "./MessageItem.css";
+
 function getTime(fecha) {
   if (!fecha) return "";
   const match = fecha.match(/(\d{1,2}:\d{2})/);

@@ -1,3 +1,5 @@
+import "./ChatEmpty.css";
+
 export default function ChatEmpty() {
   return (
     <main className="chat-panel">

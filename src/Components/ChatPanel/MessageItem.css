@@ -1,0 +1,46 @@
+.message {
+  position: relative;
+  max-width: min(80%, 38rem);
+  padding: 0.4rem 0.6rem 0.3rem;
+  border-radius: 0.5rem;
+  background: var(--panel-alt);
+  box-shadow: 0 1px 0.5px rgba(0, 0, 0, 0.3);
+  align-self: flex-start;
+  color: var(--text);
+}
+.message.mine {
+  background: var(--mine);
+  align-self: flex-end;
+}
+.message::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 9px;
+  height: 13px;
+  background: inherit;
+}
+.message:not(.mine)::after {
+  left: -8px;
+  clip-path: polygon(100% 0, 100% 100%, 0 0);
+}
+.message.mine::after {
+  right: -8px;
+  clip-path: polygon(0 0, 0 100%, 100% 0);
+}
+.message p {
+  margin: 0;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+.message-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25rem;
+  margin-top: 0.15rem;
+}
+.message-time { font-size: 0.68rem; color: rgba(255, 255, 255, 0.55); line-height: 1; }
+.message-ticks { font-size: 0.9rem; color: rgba(255, 255, 255, 0.65); line-height: 1; }

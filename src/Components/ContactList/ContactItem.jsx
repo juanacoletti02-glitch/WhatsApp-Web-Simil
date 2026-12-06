@@ -1,3 +1,5 @@
+import "./ContactItem.css";
+
 export default function ContactItem({ contact, isSelected, isOpen, onSelect, onToggleMenu }) {
   const lastMessage = contact.mensajes[contact.mensajes.length - 1];
   const initial = contact.nombre.charAt(0).toUpperCase();

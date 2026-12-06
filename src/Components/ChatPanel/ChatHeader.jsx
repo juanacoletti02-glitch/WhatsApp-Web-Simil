@@ -1,3 +1,5 @@
+import "./ChatHeader.css";
+
 export default function ChatHeader({ contact, onBack }) {
   const initial = contact.nombre.charAt(0).toUpperCase();
 

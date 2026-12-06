@@ -1,4 +1,5 @@
 import SettingsItem from "./SettingsItem";
+import "./SettingsView.css";
 
 function getInitials(name) {
   if (!name) return "?";

@@ -1,3 +1,5 @@
+import "./RailNavItem.css";
+
 export default function RailNavItem({ item, isActive }) {
   return (
     <li>

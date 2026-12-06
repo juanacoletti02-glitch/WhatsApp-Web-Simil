@@ -1,3 +1,5 @@
+import "./MessageBar.css";
+
 export default function MessageBar({
   message,
   hasMessage,

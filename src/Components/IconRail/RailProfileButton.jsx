@@ -1,3 +1,5 @@
+import "./RailProfileButton.css";
+
 export default function RailProfileButton({ initials, onClick }) {
   return (
     <button

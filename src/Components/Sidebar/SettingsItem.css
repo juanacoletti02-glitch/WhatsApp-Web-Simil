@@ -1,0 +1,31 @@
+.settings-item {
+  display: flex;
+  align-items: center;
+  gap: 0.875rem;
+  width: 100%;
+  border: none;
+  background: transparent;
+  color: var(--text);
+  text-align: left;
+  cursor: pointer;
+  padding: 0.875rem 0.5rem;
+  border-radius: 0.5rem;
+}
+.settings-item:hover { background: var(--rail-hover); }
+.settings-item-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--panel-alt);
+  color: var(--text);
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+.settings-item-text { display: flex; flex-direction: column; gap: 0.1rem; min-width: 0; }
+.settings-item-text strong { font-weight: 500; font-size: 0.95rem; }
+.settings-item-text small { font-size: 0.78rem; color: var(--muted); line-height: 1.25; }
+.settings-item.danger { color: var(--danger); }
+.settings-item.danger:hover { background: var(--danger-bg); }
+.settings-item.danger .settings-item-icon { color: var(--danger); }

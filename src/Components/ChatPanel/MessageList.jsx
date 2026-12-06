@@ -1,4 +1,5 @@
 import MessageItem from "./MessageItem";
+import "./MessageList.css";
 
 export default function MessageList({ messages }) {
   return (

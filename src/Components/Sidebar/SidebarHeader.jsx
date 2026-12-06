@@ -1,3 +1,5 @@
+import "./SidebarHeader.css";
+
 export default function SidebarHeader() {
   return (
     <header className="sidebar-header">

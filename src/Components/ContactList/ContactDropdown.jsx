@@ -1,3 +1,5 @@
+import "./ContactDropdown.css";
+
 const menuActions = [
   { id: "archivar", label: "Archivar chat", icon: "bi-archive" },
   { id: "silenciar", label: "Silenciar notificaciones", icon: "bi-bell-slash" },
