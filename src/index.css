@@ -136,8 +136,14 @@ textarea:focus-visible {
 
 /* Sidebar: scrollbar nativo oculto (se usa uno custom corto) */
 .sidebar-content {
-  scrollbar-width: none;
+  scrollbar-width: none !important;
+  -ms-overflow-style: none;
 }
-.sidebar-content::-webkit-scrollbar {
-  display: none;
+.sidebar-content::-webkit-scrollbar,
+.sidebar-content::-webkit-scrollbar-thumb,
+.sidebar-content::-webkit-scrollbar-track {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+  background: transparent !important;
 }

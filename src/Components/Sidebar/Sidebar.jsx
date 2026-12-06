@@ -10,7 +10,7 @@ export default function Sidebar({ view = "chats", onBack }) {
   const { user, logout } = useContext(AuthContext);
   const navigate = useNavigate();
   const contentRef = useRef(null);
-  const [thumb, setThumb] = useState({ height: 0, top: 0, visible: false });
+  const [thumb, setThumb] = useState({ height: 15, top: 0, visible: false });
 
   useEffect(() => {
     if (view !== "chats") return;
@@ -20,14 +20,16 @@ export default function Sidebar({ view = "chats", onBack }) {
     function update() {
       const { scrollHeight, clientHeight, scrollTop } = el;
       if (scrollHeight <= clientHeight + 1) {
-        setThumb({ height: 0, top: 0, visible: false });
+        setThumb((prev) => ({ ...prev, visible: false }));
         return;
       }
-      const maxThumb = 72;
-      const minThumb = 32;
-      const height = Math.max(minThumb, Math.min(maxThumb, (clientHeight / scrollHeight) * clientHeight));
+      const height = 15;
       const maxTop = clientHeight - height;
-      const top = maxTop <= 0 ? 0 : (scrollTop / (scrollHeight - clientHeight)) * maxTop;
+      const damping = 0.4;
+      const top =
+        maxTop <= 0
+          ? 0
+          : ((scrollTop / (scrollHeight - clientHeight)) * maxTop) * damping;
       setThumb({ height, top, visible: true });
     }
 
