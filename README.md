@@ -9,6 +9,14 @@ Proyecto final de **Frontend** (React + Vite): una recreación visual y funciona
 
 > Si al momento de leer esto el deploy todavía no está publicado, podés correr el proyecto de forma local con los pasos de abajo.
 
+### Publicar en Vercel
+
+1. Importar el repositorio en Vercel.
+2. Seleccionar framework preset **Vite**.
+3. Build command: `npm run build`.
+4. Output directory: `dist`.
+5. Deployar y verificar login, chat, menús y vista de ajustes.
+
 ## Qué hace la app
 
 - **Login** con formulario controlado (nombre de usuario + contraseña) y validaciones.
