@@ -98,15 +98,13 @@ textarea:focus-visible {
 }
 
 /* Scrollbars (listas, ajustes, chat y menús) */
-.sidebar-content,
 .settings-scroll,
 .message-list,
 .contact-dropdown {
   scrollbar-width: thin;
-  scrollbar-color: #1d1f1f;
+  scrollbar-color: rgba(255, 255, 255, 0.16) transparent;
 }
 
-.sidebar-content::-webkit-scrollbar,
 .settings-scroll::-webkit-scrollbar,
 .message-list::-webkit-scrollbar,
 .contact-dropdown::-webkit-scrollbar {
@@ -114,38 +112,32 @@ textarea:focus-visible {
   height: 6px;
 }
 
-.sidebar-content::-webkit-scrollbar-track,
 .settings-scroll::-webkit-scrollbar-track,
 .message-list::-webkit-scrollbar-track,
 .contact-dropdown::-webkit-scrollbar-track {
   background: transparent;
 }
 
-.sidebar-content::-webkit-scrollbar-thumb,
 .settings-scroll::-webkit-scrollbar-thumb,
 .message-list::-webkit-scrollbar-thumb,
 .contact-dropdown::-webkit-scrollbar-thumb {
-  background: transparent;
+  background: rgba(255, 255, 255, 0.16);
   border-radius: 999px;
 }
 
-.sidebar-content:hover::-webkit-scrollbar-thumb,
-.settings-scroll:hover::-webkit-scrollbar-thumb,
-.message-list:hover::-webkit-scrollbar-thumb,
-.contact-dropdown:hover::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.25);
-}
-
-.sidebar-content::-webkit-scrollbar-thumb:hover,
 .settings-scroll::-webkit-scrollbar-thumb:hover,
 .message-list::-webkit-scrollbar-thumb:hover,
-.contact-dropdown::-webkit-scrollbar-thumb:hover {
-  background: #ffffff;
-}
-
-.sidebar-content::-webkit-scrollbar-thumb:active,
+.contact-dropdown::-webkit-scrollbar-thumb:hover,
 .settings-scroll::-webkit-scrollbar-thumb:active,
 .message-list::-webkit-scrollbar-thumb:active,
 .contact-dropdown::-webkit-scrollbar-thumb:active {
-  background: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+/* Sidebar: scrollbar nativo oculto (se usa uno custom corto) */
+.sidebar-content {
+  scrollbar-width: none;
+}
+.sidebar-content::-webkit-scrollbar {
+  display: none;
 }

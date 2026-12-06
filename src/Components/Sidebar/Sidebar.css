@@ -8,12 +8,37 @@
   min-width: 0;
 }
 
+.sidebar-scroll {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
 .sidebar-content {
   overflow-y: auto;
   min-height: 0;
   flex: 1;
-  scrollbar-gutter: stable;
   margin: 8px 0;
+}
+
+.sidebar-scrollbar {
+  width: 10px;
+  margin: 8px 2px;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.sidebar-scrollbar-thumb {
+  width: 6px;
+  margin: 0 auto;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  min-height: 32px;
+  cursor: default;
 }
 
 /* Desktop: ancho fijo del sidebar */
