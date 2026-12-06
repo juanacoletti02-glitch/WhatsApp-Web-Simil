@@ -11,4 +11,4 @@
   display: grid;
   gap: 1rem;
 }
-.notfound-card a { color: var(--accent); font-weight: 600; }
+.notfound-card a { color: var(--primary); font-weight: 600; }

@@ -4,11 +4,11 @@
   border: none;
   border-radius: 50%;
   background: transparent;
-  color: var(--muted);
+  color: var(--text-muted);
   font-size: 1.25rem;
   cursor: pointer;
   display: grid;
   place-items: center;
 }
-.icon-btn:hover { background: var(--rail-hover); color: var(--text); }
-.icon-btn.active { background: var(--rail-hover); color: var(--text); }
+.icon-btn:hover { background: var(--hover); color: var(--text); }
+.icon-btn.active { background: var(--hover); color: var(--text); }

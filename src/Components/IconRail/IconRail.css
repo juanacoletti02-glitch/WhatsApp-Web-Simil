@@ -1,7 +1,7 @@
 /* Icon Rail */
 .icon-rail {
-  background: var(--rail);
-  color: var(--muted);
+  background: var(--surface);
+  color: var(--text-muted);
   padding: 0.5rem;
   border-bottom: 1px solid var(--border);
   display: flex;

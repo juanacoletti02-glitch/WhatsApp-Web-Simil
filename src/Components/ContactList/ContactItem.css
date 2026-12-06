@@ -5,9 +5,9 @@
   border-bottom: 1px solid var(--border);
   background: transparent;
 }
-.contact-item:hover { background: var(--panel-alt); }
+.contact-item:hover { background: var(--surface-alt); }
 .contact-item.active { background: #2a3942; }
-.contact-item.menu-open { z-index: 10; background: var(--panel-alt); }
+.contact-item.menu-open { z-index: 10; background: var(--surface-alt); }
 
 .contact-main {
   flex: 1;
@@ -51,10 +51,10 @@
   gap: 0.5rem;
   align-items: baseline;
 }
-.contact-item h2 { font-size: 1rem; font-weight: 400; color: var(--text-strong); }
-.contact-item small { color: var(--muted); font-size: 0.75rem; white-space: nowrap; flex-shrink: 0; }
+.contact-item h2 { font-size: 1rem; font-weight: 400; color: var(--text-bright); }
+.contact-item small { color: var(--text-muted); font-size: 0.75rem; white-space: nowrap; flex-shrink: 0; }
 .contact-item p {
-  color: var(--muted);
+  color: var(--text-muted);
   font-size: 0.875rem;
   white-space: nowrap;
   overflow: hidden;
@@ -69,12 +69,12 @@
   padding-right: 0.5rem;
   flex-shrink: 0;
 }
-.contact-pin { color: var(--muted); font-size: 0.75rem; opacity: 0.35; }
-.contact-pin.is-pinned { color: var(--accent); opacity: 1; }
+.contact-pin { color: var(--text-muted); font-size: 0.75rem; opacity: 0.35; }
+.contact-pin.is-pinned { color: var(--primary); opacity: 1; }
 .contact-menu-btn {
   border: none;
   background: transparent;
-  color: var(--muted);
+  color: var(--text-muted);
   cursor: pointer;
   width: 1.75rem;
   height: 1.75rem;
@@ -83,4 +83,4 @@
   place-items: center;
   font-size: 0.9rem;
 }
-.contact-menu-btn:hover { background: var(--rail-hover); color: var(--text); }
+.contact-menu-btn:hover { background: var(--hover); color: var(--text); }

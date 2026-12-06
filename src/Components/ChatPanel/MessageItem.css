@@ -3,13 +3,13 @@
   max-width: min(80%, 38rem);
   padding: 0.4rem 0.6rem 0.3rem;
   border-radius: 0.5rem;
-  background: var(--panel-alt);
+  background: var(--surface-alt);
   box-shadow: 0 1px 0.5px rgba(0, 0, 0, 0.3);
   align-self: flex-start;
   color: var(--text);
 }
 .message.mine {
-  background: var(--mine);
+  background: var(--bubble-mine);
   align-self: flex-end;
 }
 .message::after {

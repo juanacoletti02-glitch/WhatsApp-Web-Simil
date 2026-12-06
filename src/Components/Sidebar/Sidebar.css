@@ -1,6 +1,6 @@
 /* Sidebar */
 .sidebar {
-  background: var(--panel);
+  background: var(--surface);
   border-bottom: 1px solid var(--border);
   display: flex;
   flex-direction: column;

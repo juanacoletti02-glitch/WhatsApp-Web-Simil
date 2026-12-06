@@ -6,7 +6,7 @@
   max-width: min(18rem, calc(100vw - 1rem));
   max-height: calc(100dvh - 1rem);
   overflow-y: auto;
-  background: var(--panel-alt);
+  background: var(--surface-alt);
   border: 1px solid var(--border);
   border-radius: 0.5rem;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
@@ -25,8 +25,8 @@
   text-align: left;
   cursor: pointer;
 }
-.dropdown-item:hover { background: var(--rail-hover); }
-.dropdown-item i { width: 1.1rem; text-align: center; color: var(--muted); flex-shrink: 0; }
+.dropdown-item:hover { background: var(--hover); }
+.dropdown-item i { width: 1.1rem; text-align: center; color: var(--text-muted); flex-shrink: 0; }
 .dropdown-divider {
   height: 1px;
   background: var(--border);

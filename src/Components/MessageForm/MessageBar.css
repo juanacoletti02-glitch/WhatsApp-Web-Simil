@@ -1,6 +1,6 @@
 .message-bar {
   display: flex;
-  align-items: center;
+  align-items: flex-end;
   gap: 0.25rem;
   background: rgba(255, 255, 255, 0.06);
   border: 1px solid rgba(255, 255, 255, 0.08);
@@ -8,10 +8,8 @@
   padding: 0.3rem 0.4rem;
   backdrop-filter: blur(8px);
 }
-.message-bar:focus-within {
-  box-shadow: 0 0 0 2px var(--accent);
-}
-.message-bar input {
+
+.message-bar textarea {
   flex: 1;
   min-width: 0;
   border: none;
@@ -19,12 +17,18 @@
   color: var(--text);
   font-size: 0.9375rem;
   padding: 0.5rem 0.25rem;
+  resize: none;
+  overflow-y: auto;
+  min-height: 2.25rem;
+  max-height: 8rem;
+  line-height: 1.35;
 }
-.message-bar input::placeholder { color: var(--muted); }
+.message-bar textarea::placeholder { color: var(--text-muted); }
+
 .message-icon-btn {
   border: none;
   background: transparent;
-  color: var(--muted);
+  color: var(--text-muted);
   width: 2.25rem;
   height: 2.25rem;
   border-radius: 50%;
@@ -37,7 +41,7 @@
 .message-icon-btn:hover { background: rgba(255, 255, 255, 0.1); color: var(--text); }
 .message-send-btn {
   border: none;
-  background: var(--accent);
+  background: var(--primary);
   color: #0b141a;
   width: 2.25rem;
   height: 2.25rem;
