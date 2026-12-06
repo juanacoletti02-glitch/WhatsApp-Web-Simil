@@ -5,9 +5,9 @@ Proyecto final de **Frontend** (React + Vite): una recreación visual y funciona
 ## Demo / deploy
 
 - Repositorio: https://github.com/juanacoletti02-glitch/WhatsApp-Web-Simil
-- Deploy en Vercel: _(pendiente de publicar)_
+- Deploy en Vercel: https://whats-app-web-simil.vercel.app
 
-> Si al momento de leer esto el deploy todavía no está publicado, podés correr el proyecto de forma local con los pasos de abajo.
+> El deploy está publicado en Vercel y se puede probar en el enlace de arriba.
 
 ### Publicar en Vercel
 
