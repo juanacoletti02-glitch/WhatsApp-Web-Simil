@@ -70,7 +70,7 @@ textarea:focus-visible {
   font-size: 0.95rem;
 }
 
-/* Scrollbars discretos */
+/* Scrollbars discretas (listas, ajustes, chat y menús) */
 .sidebar-content,
 .settings-scroll,
 .message-list,
@@ -87,17 +87,31 @@ textarea:focus-visible {
   height: 6px;
 }
 
-.sidebar-content::-webkit-scrollbar-thumb,
-.settings-scroll::-webkit-scrollbar-thumb,
-.message-list::-webkit-scrollbar-thumb,
-.contact-dropdown::-webkit-scrollbar-thumb {
-  background: rgba(255, 255, 255, 0.16);
-  border-radius: 999px;
-}
-
 .sidebar-content::-webkit-scrollbar-track,
 .settings-scroll::-webkit-scrollbar-track,
 .message-list::-webkit-scrollbar-track,
 .contact-dropdown::-webkit-scrollbar-track {
   background: transparent;
+}
+
+.sidebar-content::-webkit-scrollbar-thumb,
+.settings-scroll::-webkit-scrollbar-thumb,
+.message-list::-webkit-scrollbar-thumb,
+.contact-dropdown::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 999px;
+}
+
+.sidebar-content:hover::-webkit-scrollbar-thumb,
+.settings-scroll:hover::-webkit-scrollbar-thumb,
+.message-list:hover::-webkit-scrollbar-thumb,
+.contact-dropdown:hover::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.sidebar-content::-webkit-scrollbar-thumb:hover,
+.settings-scroll::-webkit-scrollbar-thumb:hover,
+.message-list::-webkit-scrollbar-thumb:hover,
+.contact-dropdown::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
 }
