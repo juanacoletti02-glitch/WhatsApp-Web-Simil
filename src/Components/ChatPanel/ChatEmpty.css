@@ -8,5 +8,16 @@
   background: var(--surface-alt);
   border-bottom: 6px solid var(--primary);
 }
-.chat-empty h2 { color: var(--text); font-size: 32px; font-weight: 300; margin-bottom: 12px; }
-.chat-empty p { max-width: 480px; margin: 0 auto; line-height: 1.5; }
+
+.chat-empty h2 { 
+  color: var(--text); 
+  font-size: 32px; 
+  font-weight: 300; 
+  margin-bottom: 12px; 
+}
+
+.chat-empty p { 
+  max-width: 480px; 
+  margin: 0 auto; 
+  line-height: 1.5; 
+}

@@ -9,7 +9,7 @@
   overflow: hidden;
 }
 
-/* Mobile: se muestra sidebar o chat, nunca ambos */
+/* Mobile: se muestra sidebar o chat */
 @media (max-width: 750px) {
   .app-layout .sidebar { display: flex; flex: 1; min-height: 0; }
   .app-layout .chat-panel { display: none; }

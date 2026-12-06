@@ -2,12 +2,20 @@
   position: relative;
   display: flex;
   align-items: center;
-  border-bottom: 1px solid var(--border);
   background: transparent;
 }
-.contact-item:hover { background: var(--surface-alt); }
-.contact-item.active { background: #2a3942; }
-.contact-item.menu-open { z-index: 10; background: var(--surface-alt); }
+.contact-item:hover { 
+  background: var(--surface-alt); 
+}
+
+.contact-item.active { 
+  background: #2a3942; 
+}
+
+.contact-item.menu-open { 
+  z-index: 10; background: 
+  var(--surface-alt); 
+}
 
 .contact-main {
   flex: 1;
@@ -51,8 +59,20 @@
   gap: 8px;
   align-items: baseline;
 }
-.contact-item h2 { font-size: 16px; font-weight: 400; color: var(--text-bright); }
-.contact-item small { color: var(--text-muted); font-size: 12px; white-space: nowrap; flex-shrink: 0; }
+
+.contact-item h2 { 
+  font-size: 16px; 
+  font-weight: 400; 
+  color: var(--text-bright); 
+}
+
+.contact-item small { 
+  color: var(--text-muted); 
+  font-size: 12px; 
+  white-space: nowrap; 
+  flex-shrink: 0; 
+}
+
 .contact-item p {
   color: var(--text-muted);
   font-size: 14px;
@@ -69,8 +89,18 @@
   padding-right: 8px;
   flex-shrink: 0;
 }
-.contact-pin { color: var(--text-muted); font-size: 12px; opacity: 0.35; }
-.contact-pin.is-pinned { color: var(--primary); opacity: 1; }
+
+.contact-pin { 
+  color: var(--text-muted); 
+  font-size: 12px; 
+  opacity: 0.35; 
+}
+
+.contact-pin.is-pinned { 
+  color: var(--primary); 
+  opacity: 1; 
+}
+
 .contact-menu-btn {
   border: none;
   background: transparent;
@@ -83,4 +113,7 @@
   place-items: center;
   font-size: 14.4px;
 }
-.contact-menu-btn:hover { background: var(--hover); color: var(--text); }
+.contact-menu-btn:hover { 
+  background: var(--hover); 
+  color: var(--text); 
+}

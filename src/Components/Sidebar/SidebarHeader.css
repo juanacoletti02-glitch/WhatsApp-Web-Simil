@@ -40,7 +40,10 @@
   display: grid;
   place-items: center;
 }
-.sidebar-icon-btn:hover { background: var(--surface-alt); color: var(--text); }
+.sidebar-icon-btn:hover { 
+  background: var(--surface-alt); 
+  color: var(--text); 
+}
 
 .sidebar-add-btn {
   width: 40px;
@@ -55,7 +58,9 @@
   place-items: center;
   font-weight: 600;
 }
-.sidebar-add-btn:hover { background: #06cf9c; }
+.sidebar-add-btn:hover { 
+  background: #06cf9c; 
+}
 
 /* Search */
 .sidebar-search {
@@ -68,7 +73,12 @@
   height: 36px;
   color: var(--text-muted);
 }
-.sidebar-search i { font-size: 14px; flex-shrink: 0; }
+
+.sidebar-search i { 
+  font-size: 14px; 
+  flex-shrink: 0; 
+}
+
 .sidebar-search input {
   flex: 1;
   border: none;
@@ -79,7 +89,10 @@
   padding: 0;
   outline: none;
 }
-.sidebar-search input::placeholder { color: var(--text-muted); }
+.sidebar-search input::placeholder { 
+  color: var(--text-muted); 
+}
+
 .sidebar-search:focus-within {
   box-shadow: inset 0 0 0 2px var(--primary);
 }
@@ -92,7 +105,10 @@
   padding-bottom: 4px;
   scrollbar-width: none;
 }
-.sidebar-filters::-webkit-scrollbar { display: none; }
+
+.sidebar-filters::-webkit-scrollbar { 
+  display: none; 
+}
 
 .filter-chip {
   border: none;
@@ -105,7 +121,11 @@
   white-space: nowrap;
   flex-shrink: 0;
 }
-.filter-chip:hover { background: #2a3942; color: var(--text); }
+.filter-chip:hover { 
+  background: #2a3942; 
+  color: var(--text); 
+}
+
 .filter-chip.active {
   background: var(--primary-muted);
   color: var(--primary-text);
@@ -128,12 +148,23 @@
   cursor: pointer;
   font-size: 16px;
 }
-.archived-row:hover { background: var(--surface-alt); }
+.archived-row:hover { 
+  background: var(--surface-alt); 
+}
+
 .archived-left {
   display: flex;
   align-items: center;
   gap: 20px;
   color: var(--text);
 }
-.archived-left i { color: var(--text-muted); font-size: 18px; }
-.archived-count { color: var(--primary); font-size: 13px; }
+
+.archived-left i { 
+  color: var(--text-muted); 
+  font-size: 18px; 
+}
+
+.archived-count { 
+  color: var(--primary); 
+  font-size: 13px; 
+}

@@ -9,7 +9,10 @@
   min-height: 0;
   flex-shrink: 0;
 }
-.icon-rail nav { flex: 1; min-height: 0; }
+.icon-rail nav { flex: 1; 
+  min-height: 0; 
+}
+
 .icon-rail ul {
   display: flex;
   justify-content: space-around;

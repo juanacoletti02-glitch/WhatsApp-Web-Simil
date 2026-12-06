@@ -25,8 +25,16 @@
   text-align: left;
   cursor: pointer;
 }
-.dropdown-item:hover { background: var(--hover); }
-.dropdown-item i { width: 17.6px; text-align: center; color: var(--text-muted); flex-shrink: 0; }
+.dropdown-item:hover { 
+  background: var(--hover); 
+}
+
+.dropdown-item i { width: 17.6px; 
+  text-align: center; 
+  color: var(--text-muted); 
+  flex-shrink: 0; 
+}
+
 .dropdown-divider {
   height: 1px;
   background: var(--border);

@@ -11,4 +11,7 @@
   display: grid;
   gap: 16px;
 }
-.notfound-card a { color: var(--primary); font-weight: 600; }
+.notfound-card a { 
+  color: var(--primary); 
+  font-weight: 600; 
+}
